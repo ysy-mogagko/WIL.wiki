@@ -1,5 +1,6 @@
 # [YSY-MOGAGKO-WIKI](https://github.com/ysy-mogagko/WIL/wiki)
 
+- [스터디 진행방식](https://github.com/ysy-mogagko/WIL/wiki/Study-Plan)
 - [참가신청 - jungeu1509@gmail.com](mailto:jungeu1509@gmail.com)
 
 ## [WIL 쓰는 방법](https://github.com/ysy-mogagko/WIL/wiki/WIL(This-Week-I-Learn))
