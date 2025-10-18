@@ -1,0 +1,8 @@
+# [YSY-MOGAGKO-WIKI](https://github.com/ysy-mogagko/WIL/wiki)
+
+- [참가신청 - jungeu1509@gmail.com](mailto:jungeu1509@gmail.com)
+
+## [WIL 쓰는 방법](https://github.com/ysy-mogagko/WIL/wiki/WIL(This-Week-I-Learn))
+
+- [Branch Prefix 를 통한 Pull Request 자동생성 가이드](https://github.com/ysy-mogagko/WIL/wiki/Branch-Prefix-%EB%A5%BC-%ED%86%B5%ED%95%9C-Pull-Request-%EC%9E%90%EB%8F%99%EC%83%9D%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [지금까지 WIL 보러가기](https://github.com/ysy-mogagko/WIL)
