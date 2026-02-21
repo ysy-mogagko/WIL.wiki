@@ -10,8 +10,6 @@
 
 - [스터디 진행방식](https://github.com/ysy-mogagko/WIL/wiki/Study-Plan)
 
-- [WIKI](https://github.com/ysy-mogagko/WIL/wiki)
-
 ## 참가문의
 
 다양한 사이트에서 스터디 모집글을 올리고 있습니다.
