@@ -8,6 +8,8 @@
 
 - [활동기록 - This Week I Learn](https://github.com/ysy-mogagko/WIL)
 
+- [스터디 진행방식](https://github.com/ysy-mogagko/WIL/wiki/Study-Plan)
+
 - [WIKI](https://github.com/ysy-mogagko/WIL/wiki)
 
 ## 참가문의
