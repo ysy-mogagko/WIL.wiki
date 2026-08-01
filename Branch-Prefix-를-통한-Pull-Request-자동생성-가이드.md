@@ -18,7 +18,7 @@ pr 에서 공부 내용에 따라 labels 를 선택할 수 있습니다.
 
 현재 적용된 label은 아래와 같습니다.
 
-![labels](https://github.com/ysy-mogagko/WIL/blob/main/Guide/image/branch-prefix/labels.png)
+![labels](https://github.com/ysy-mogagko/WIL/blob/main/image/branch-prefix/labels.png)
 
 |label명|prefix|
 |---|---|
@@ -35,5 +35,5 @@ pr 에서 공부 내용에 따라 labels 를 선택할 수 있습니다.
 
 prefix를 적용한 브랜치를 push를 할경우 아래처럼 label이 적용된 pr이 자동생성됩니다.
 
-![proj-branch-pr](https://github.com/ysy-mogagko/WIL/blob/main/Guide/image/branch-prefix/proj-branch-pr.png)
+![proj-branch-pr](https://github.com/ysy-mogagko/WIL/blob/main/image/branch-prefix/proj-branch-pr.png)
 
