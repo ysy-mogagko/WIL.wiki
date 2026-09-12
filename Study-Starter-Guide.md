@@ -27,8 +27,8 @@
 양식은 깃허브 README나 아래의 링크 참고 부탁드립니다.
 
 - [PR 컨벤션 가이드](https://github.com/ysy-mogagko/WIL/wiki/WIL(This-Week-I-Learn))
-
 - [Branch 접두어 가이드](https://github.com/ysy-mogagko/WIL/wiki/Branch-Prefix-%EB%A5%BC-%ED%86%B5%ED%95%9C-Pull-Request-%EC%9E%90%EB%8F%99%EC%83%9D%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [지금까지 참여한 스터디원들의 글 보러가기](https://github.com/ysy-mogagko/WIL)
 
 카카오톡으로 스터디 시작 직후 스터디 날짜의 폴더를 생성하고 알려드리고 종료 30분 전 작성요청 알림을 드립니다.
 
